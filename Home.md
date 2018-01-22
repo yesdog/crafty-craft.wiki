@@ -2,7 +2,7 @@
 
 #### Here's some links to help you find what you're looking for
 
-##### Main Links
+#### Main Links
 
 [General Server info](docs/general.md)
 
@@ -10,7 +10,7 @@
 
 [Staff Rules](docs/staffrules.md)
 
-##### Vanilla Survival
+#### Vanilla Survival
 
 [Server Rules](docs/survivalrules.md)
 
