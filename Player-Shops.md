@@ -1,6 +1,4 @@
-## Server Shops
-
-If you want to create your own shop contact BrandonHyde in game.
+If you want to create your own shop contact a staff member in game.
 
 Entity names can be found [Here](http://google.co.uk).
 
