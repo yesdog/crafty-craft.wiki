@@ -1,5 +1,4 @@
 ## Server Rules
-*Please read these carefully and take note*
 
 1. *Be respectful of other players*
 
