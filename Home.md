@@ -4,5 +4,9 @@
 
 ##### General
 
+[General Server info](docs/general.md)
+
 [Server Rules](docs/rules.md)
+
 [Staff Rules](docs/staffrules.md)
+
