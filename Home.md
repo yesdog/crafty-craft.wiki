@@ -2,4 +2,7 @@
 
 #### Here's some links to help you find what you're looking for
 
+##### General
+
 [Server Rules](docs/rules.md)
+[Staff Rules](docs/staffrules.md)
