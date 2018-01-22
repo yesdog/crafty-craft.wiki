@@ -1,7 +1,7 @@
 ## Server Rules
 *Please read these carefully and take note*
 
-**_1. Be respectful of other players**_
+_1._ **Be respectful of other players**
 
 *2. No harassment*
 
