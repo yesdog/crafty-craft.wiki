@@ -12,5 +12,5 @@
 
 #### Plugin Tutorials
 
-[Player Shops](docs/survivalrules.md)
+[Player Shops](docs/playershops.md)
 
