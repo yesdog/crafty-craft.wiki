@@ -10,7 +10,7 @@
 
 [Staff Rules](docs/staffrules.md)
 
-#### Vanilla Survival
+#### Plugin Tutorials
 
-[Server Rules](docs/survivalrules.md)
+[Player Shops](docs/survivalrules.md)
 
