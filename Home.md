@@ -10,7 +10,16 @@
 
 [Staff Rules](docs/staffrules.md)
 
+#### Vanilla
+
+[Vanilla Commands]()
+
+#### Modded
+
+[Modded Commands]()
+
 #### Plugin Tutorials
 
 [Player Shops](https://github.com/yesdog/crafty-craft/wiki/Player-Shops)
 
+[Player Shops](https://github.com/yesdog/crafty-craft/wiki/Player-Shops)
