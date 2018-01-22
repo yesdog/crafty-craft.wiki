@@ -12,5 +12,5 @@
 
 #### Plugin Tutorials
 
-[Player Shops](docs/player-shops.md)
+[Player Shops](docs/Player-Shops.md)
 
