@@ -12,11 +12,11 @@
 
 #### Vanilla
 
-[Vanilla Commands]()
+[Important Vanilla Commands]()
 
 #### Modded
 
-[Modded Commands]()
+[Important Modded Commands]()
 
 #### Plugin Tutorials
 
