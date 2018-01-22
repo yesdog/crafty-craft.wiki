@@ -12,5 +12,5 @@
 
 #### Plugin Tutorials
 
-[Player Shops](docs/playershops.md)
+[Player Shops](https://github.com/yesdog/crafty-craft/wiki/Player-Shops)
 
