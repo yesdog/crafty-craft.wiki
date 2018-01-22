@@ -1,5 +1,4 @@
 ## Server Rules
-
 1. *Be respectful of other players*
 
 2. *No harassing staff or players*
