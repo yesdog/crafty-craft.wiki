@@ -2,4 +2,4 @@
 
 #### Here's some links to help you find what you're looking for
 
-######[Server Rules](docs/rules.md)
+#####[Server Rules](docs/rules.md)
