@@ -1,3 +1,3 @@
-#### This is the wiki for Yesdog's Crafty Craft
+## This is the wiki for Yesdog's Crafty Craft
 
-## Here's some links to help you find what you're looking for
+#### Here's some links to help you find what you're looking for
