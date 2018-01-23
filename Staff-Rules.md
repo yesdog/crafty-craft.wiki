@@ -1,3 +1,5 @@
+
+***
 ##These are the rules that should be followed by all staff members, at all times.
 
 ###In-game Rules
