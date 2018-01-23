@@ -1,7 +1,7 @@
 
-## These are the rules that should be followed by all staff members, at all times.
+#### These are the rules that should be followed by all staff members, at all times.
 
-In-game Rules
+##### In-game Rules
 
 1. Staff must always respect players, and other staff equally. Regardless of rank, status, or previous offences.
 
