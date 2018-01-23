@@ -12,3 +12,5 @@
 4. Creative should only be used during building server structures, giving donors items they purchased and to refund players with lost items (Proof required)
 
 5. Don't use /speed to fly across servers quickly, as this causes great lag and a risk of corruption. Using it in small spaces is allowed however
+
+6. Do not teleport to players without permission from said person, unless you are inspecting suspicious activity. Always be in vanish when this is the case.
