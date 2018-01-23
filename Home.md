@@ -8,7 +8,7 @@
 
 [General Server Rules](docs/rules.md)
 
-[Staff Rules](docs/staffrules.md)
+[Staff Rules](https://github.com/yesdog/crafty-craft/wiki/Staff-Rules)
 
 #### Vanilla
 
