@@ -7,18 +7,18 @@
 
 4. *No trolling or tricking players*
 
-5. *No foul language*
+5. *No cursing*
 
-6. *Avoid excessive cursing*
+6. *Do not ask staff for free items*
 
 7. *No hateful or discriminatory speech*
 
 8. *No hacking or using x-ray mods/resource packs*
 
-9. *No advertising or spamming*
+9. *No advertising or spamming (includes caps and breaking a single message into multiple lines)*
 
-10. *Respect staff*
+10. *Respect staff and their decisions*
 
 11. *No impersonating staff*
 
-12. *No 1x1 towers or any other 'spam' builds*
+12. *No 1x1 towers, inappropriate or any other 'spam' builds*
