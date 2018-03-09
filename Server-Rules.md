@@ -1,5 +1,5 @@
 ## Server Rules
-1. *Be respectful of other players*
+1. *Be respectful of all other players*
 
 2. *No harassing staff or players*
 
@@ -17,7 +17,7 @@
 
 9. *No hacking or using x-ray mods/resource packs*
 
-10. *No advertising or spamming (includes caps and breaking a single message into multiple lines)*
+10. *No advertising or spamming (includes unnecessary caps and breaking a single message into multiple lines)*
 
 11. *Respect staff and their decisions*
 
