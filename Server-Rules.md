@@ -24,3 +24,5 @@
 12. *No impersonating staff*
 
 13. *No 1x1 towers, inappropriate or any other 'spam' builds*
+
+14. *If you find a glitch, report it to a staff member or on discord! Do not take advantage of any glitches you find!*
