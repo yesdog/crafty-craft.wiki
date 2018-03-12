@@ -13,7 +13,7 @@
 
 7. *Do not ask staff for free items*
 
-8. *No hateful or discriminatory speech*
+8. *ANY display of hate or discrimination is grounds for immediate and permanent ban without warning.*
 
 9. *No hacking or using x-ray mods/resource packs*
 
